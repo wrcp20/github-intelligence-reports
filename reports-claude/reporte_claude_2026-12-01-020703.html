@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reporte Ecosistema Claude - 2026-12-01-020703</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 1100px; margin: 0 auto; padding: 24px; color: #1a1a1a; line-height: 1.6; }
+  h1 { color: #c0392b; border-bottom: 2px solid #c0392b; padding-bottom: 8px; }
+  h2 { color: #2c3e50; border-bottom: 1px solid #bdc3c7; padding-bottom: 4px; margin-top: 32px; }
+  h3 { color: #34495e; }
+  table { border-collapse: collapse; width: 100%; margin: 16px 0; font-size: 0.9em; }
+  th { background: #2c3e50; color: white; padding: 10px 12px; text-align: left; }
+  td { padding: 8px 12px; border-bottom: 1px solid #ecf0f1; vertical-align: top; }
+  tr:nth-child(even) { background: #f8f9fa; }
+  tr:hover { background: #eaf2ff; }
+  a { color: #2980b9; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  blockquote { background: #fef9e7; border-left: 4px solid #f39c12; margin: 8px 0; padding: 10px 16px; border-radius: 0 4px 4px 0; }
+  code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; font-family: "Courier New", monospace; font-size: 0.85em; }
+  .highlight { background: #eafaf1; border-left: 4px solid #27ae60; padding: 10px 16px; margin: 16px 0; border-radius: 0 4px 4px 0; }
+  .error-section { background: #fdf2f8; border-left: 4px solid #8e44ad; padding: 10px 16px; margin: 8px 0; }
+  footer { margin-top: 48px; border-top: 1px solid #bdc3c7; padding-top: 12px; color: #7f8c8d; font-size: 0.85em; }
+</style>
+</head>
+<body>
+
+<h1>Reporte Ecosistema Claude — 2026-12-01-020703</h1>
+
+<h2>Highlights del Día</h2>
+<div class="highlight">
+  <ul>
+    <li><strong>Claude Sonnet 4.5 retirado</strong> (30 nov): El modelo <code>claude-sonnet-4-5</code> fue eliminado de la API; las peticiones actuales devuelven error. Anthropic recomienda migrar a Claude Sonnet 5.5.</li>
+    <li><strong>Fast mode eliminado para Claude Opus 4.8</strong> (30 nov): Las peticiones con <code>speed: "fast"</code> sobre Opus 4.8 ahora retornan error; se recomienda migrar a Claude Opus 5.5 para mantener fast mode.</li>
+    <li><strong>Claude Code v2.1.333 lanzado</strong> (30 nov): Soporte para <code>REVIEW.md</code> en <code>/code-review</code>, múltiples APIs nuevas para plugins/mods y correcciones críticas de rendimiento.</li>
+    <li><strong>SDK Python v2.15.0 y SDK TypeScript sdk-v1.15.0</strong> (30 nov): Nuevos códigos de error en la Admin API, retiro de modelos Sonnet 4.5 y varias correcciones de autenticación.</li>
+    <li><strong>MCP Servers v2.6.0 e Inspector 2.17.0</strong> (27 nov): Correcciones de seguridad (8 vulnerabilidades en servidores MCP, mejoras al guardia SSRF).</li>
+  </ul>
+</div>
+
+<h2>Anuncios Oficiales Anthropic</h2>
+<table>
+  <thead>
+    <tr><th>Título</th><th>Fecha</th><th>Categoría</th><th>Link</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Introducing Claude Fable 5.2 and Claude Mythos 5.2</td><td>9 nov 2026</td><td>Anuncios</td><td><a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" target="_blank">ver</a></td></tr>
+    <tr><td>Expanding our partnership with GSA to bring Claude to all levels of government</td><td>27 oct 2026</td><td>Partnerships</td><td><a href="https://www.anthropic.com/news/expanding-partnership-gsa" target="_blank">ver</a></td></tr>
+    <tr><td>Early progress on accelerating drug development with Claude</td><td>27 oct 2026</td><td>Ciencia</td><td><a href="https://www.anthropic.com/research/early-progress-drug-development" target="_blank">ver</a></td></tr>
+    <tr><td>Donating Agent Skills to the Agentic AI Foundation</td><td>22 oct 2026</td><td>Producto</td><td><a href="https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation" target="_blank">ver</a></td></tr>
+    <tr><td>Preparing for the 2026 US midterms</td><td>14 oct 2026</td><td>Salvaguardas</td><td><a href="https://www.anthropic.com/news/2026-us-midterms" target="_blank">ver</a></td></tr>
+    <tr><td>Strengthening our defenses against distillation attacks</td><td>12 oct 2026</td><td>Salvaguardas</td><td><a href="https://www.anthropic.com/news/distillation-defenses" target="_blank">ver</a></td></tr>
+    <tr><td>2026 Usage Policy update</td><td>8 oct 2026</td><td>Política</td><td><a href="https://www.anthropic.com/news/2026-usage-policy-update" target="_blank">ver</a></td></tr>
+    <tr><td>Introducing Claude Haiku 5.5</td><td>7 oct 2026</td><td>Anuncios</td><td><a href="https://www.anthropic.com/claude-haiku-5-5" target="_blank">ver</a></td></tr>
+    <tr><td>Expanding the Cyber Verification Program</td><td>6 oct 2026</td><td>Anuncios</td><td><a href="https://www.anthropic.com/news/cyber-verification-program" target="_blank">ver</a></td></tr>
+    <tr><td>Anthropic invests $100 million to train 10,000 engineers</td><td>2 oct 2026</td><td>Anuncios</td><td><a href="https://www.anthropic.com/news/claude-frontier-academy" target="_blank">ver</a></td></tr>
+  </tbody>
+</table>
+<blockquote><strong>Nota:</strong> La página mostraba una entrada del 1 dic 2026 en la sección "Anuncios" sin título ni contenido disponible al momento de generación del reporte.</blockquote>
+
+<h2>Release Notes Oficiales (platform.claude.com/docs)</h2>
+
+<h3>API</h3>
+<table>
+  <thead>
+    <tr><th>Fecha</th><th>Cambio</th><th>Link</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>30 nov 2026</td><td>Enterprise Analytics API reporta uso diario de la nueva experiencia de proyectos (beta) en <code>GET /v1/organizations/analytics/projects</code></td><td><a href="https://platform.claude.com/docs/en/manage-claude/analytics-api" target="_blank">Analytics API</a></td></tr>
+    <tr><td>30 nov 2026</td><td><strong>Claude Sonnet 4.5 retirado</strong>. Las peticiones devuelven error. Migrar a Claude Sonnet 5.5.</td><td><a href="https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide#migrating-from-sonnet-45" target="_blank">Guía migración</a></td></tr>
+    <tr><td>30 nov 2026</td><td>Compliance API cubre nueva experiencia de proyectos (beta); devuelve <code>is_coordinated: true</code> con IDs <code>chan_</code></td><td><a href="https://platform.claude.com/docs/en/manage-claude/compliance-content-data#the-new-projects-experience" target="_blank">Compliance</a></td></tr>
+    <tr><td>30 nov 2026</td><td><strong>Fast mode eliminado para Claude Opus 4.8.</strong> Las peticiones con <code>speed: "fast"</code> retornan error. Migrar a Claude Opus 5.5.</td><td><a href="https://platform.claude.com/docs/en/build-with-claude/fast-mode#feature-availability" target="_blank">Fast mode</a></td></tr>
+    <tr><td>30 nov 2026</td><td>Agentes gestionados (Managed Agents) que usen <code>speed: "fast"</code> sobre Opus 4.8 requieren actualización de configuración</td><td><a href="https://platform.claude.com/docs/en/managed-agents/agent-setup#update-semantics" target="_blank">Update semantics</a></td></tr>
+    <tr><td>30 nov 2026</td><td>Guía actualizada para fallback desde fast mode (server-side fallback y SDK middleware)</td><td><a href="https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback#falling-back-from-fast-mode" target="_blank">Fallback</a></td></tr>
+    <tr><td>23 nov 2026</td><td>Corrección de subcuenta de búsquedas web en endpoint List User Activity; <code>web_search_count</code> ahora incluye todas las búsquedas</td><td><a href="https://platform.claude.com/docs/en/api/beta/organization/analytics/users/list" target="_blank">List User Activity</a></td></tr>
+    <tr><td>23 nov 2026</td><td>La corrección aplica a datos desde el 17 nov 2026 (UTC); counts anteriores pueden cambiar</td><td>—</td></tr>
+  </tbody>
+</table>
+
+<h3>Claude Code</h3>
+<table>
+  <thead>
+    <tr><th>Versión</th><th>Fecha</th><th>Cambio</th><th>Link</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>v2.1.333</td><td>30 nov 2026</td><td><code>/code-review</code> sigue <code>REVIEW.md</code> en raíz del repo; nuevas APIs plugin/mod (<code>$.session</code>, <code>$.fs</code>, <code>$.http</code>, <code>$.model</code>); corrección de pérdida de output <code>claude -p</code> en macOS/Linux; cap 30 s en <code>git status</code> lento</td><td><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" target="_blank">CHANGELOG</a></td></tr>
+    <tr><td>v2.1.332</td><td>25 nov 2026</td><td>Skills de servidores MCP (beta) como <code>server:skill</code> en menú <code>/</code>; evento <code>PreSkillShellCommand</code>; nivel Cyber Verification Program en header; correcciones Bedrock/Foundry/Google Cloud</td><td><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" target="_blank">CHANGELOG</a></td></tr>
+    <tr><td>v2.1.331</td><td>23 nov 2026</td><td>Code Mode en Amazon Bedrock, Google Cloud Agent Platform, Microsoft Foundry y Claude Platform en AWS; <code>CLAUDE_CODE_DISABLE_RESPONSE_COMPRESSION</code>; <code>optionalDependencies</code> en manifests</td><td><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" target="_blank">CHANGELOG</a></td></tr>
+    <tr><td>v2.1.330</td><td>20 nov 2026</td><td>Sign-in en Enterprise Admin Console; mod "easel" para gráficos; tareas recurrentes y <code>/loop</code> ahora hasta 30 días (antes 7)</td><td><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" target="_blank">CHANGELOG</a></td></tr>
+    <tr><td>v2.1.329</td><td>19 nov 2026</td><td>Diálogo de confianza para hooks; vista <code>/tasks</code> para tareas programadas; fila "Server message" en <code>/mcp</code>; fila "Marketplace auto-update" en <code>/status</code></td><td><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" target="_blank">CHANGELOG</a></td></tr>
+  </tbody>
+</table>
+
+<h2>Releases — Claude Code y SDKs Oficiales (GitHub)</h2>
+<table>
+  <thead>
+    <tr><th>Repo</th><th>Versión</th><th>Fecha</th><th>Resumen</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><a href="https://github.com/anthropics/claude-code/releases" target="_blank">anthropics/claude-code</a></td><td>v2.1.333</td><td>30 nov 2026</td><td>Soporte REVIEW.md en code-review, nuevas APIs plugin/mod, correcciones de rendimiento y estabilidad</td></tr>
+    <tr><td><a href="https://github.com/anthropics/anthropic-sdk-python/releases" target="_blank">anthropics/anthropic-sdk-python</a></td><td>v2.15.0</td><td>30 nov 2026</td><td>Nuevos códigos de error Admin API (<code>api_key_requester_unconfirmed</code>, límites cost report); correcciones de refresh de token 401; retiro modelos Sonnet 4.5</td></tr>
+    <tr><td><a href="https://github.com/anthropics/anthropic-sdk-typescript/releases" target="_blank">anthropics/anthropic-sdk-typescript</a></td><td>sdk-v1.15.0</td><td>30 nov 2026</td><td>Mismos códigos de error Admin API; retiro modelos Sonnet 4.5; clarificación de docs sobre fast mode</td></tr>
+    <tr><td><a href="https://github.com/anthropics/claude-agent-sdk-python/releases" target="_blank">anthropics/claude-agent-sdk-python</a></td><td>v0.2.189</td><td>25 nov 2026</td><td>Última versión disponible; sin release notes detalladas en la página pública</td></tr>
+    <tr><td><a href="https://github.com/anthropics/claude-agent-sdk-typescript/releases" target="_blank">anthropics/claude-agent-sdk-typescript</a></td><td>v0.3.333</td><td>30 nov 2026</td><td><strong>Breaking:</strong> default <code>mcpServersDelivery</code> cambia a <code>'initialize'</code>; nuevo campo <code>description</code> en heartbeats <code>tool_progress</code>; targets Claude Code v2.1.333</td></tr>
+    <tr><td><a href="https://github.com/anthropics/anthropic-cookbook" target="_blank">anthropics/anthropic-cookbook</a></td><td>—</td><td>—</td><td>Sin releases publicadas (repositorio de ejemplos sin versionado formal)</td></tr>
+  </tbody>
+</table>
+
+<h2>Releases — Model Context Protocol</h2>
+<table>
+  <thead>
+    <tr><th>Repo</th><th>Versión</th><th>Fecha</th><th>Resumen</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><a href="https://github.com/modelcontextprotocol/specification/releases" target="_blank">modelcontextprotocol/specification</a></td><td>2026-07-28</td><td>28 jul 2026</td><td>Release estable: mayor revisión del protocolo desde su lanzamiento; núcleo sin estado, extensiones para UIs server-rendered y tareas de larga duración</td></tr>
+    <tr><td><a href="https://github.com/modelcontextprotocol/python-sdk/releases" target="_blank">modelcontextprotocol/python-sdk</a></td><td>v2.3.0</td><td>2 oct 2026</td><td>Opciones <code>max_sse_event_size</code>, <code>MCPServer(subscriptions=False)</code>; mejoras OAuth; restricción HTTP redirects al mismo origen</td></tr>
+    <tr><td><a href="https://github.com/modelcontextprotocol/typescript-sdk/releases" target="_blank">modelcontextprotocol/typescript-sdk</a></td><td>v2.4.0</td><td>23 oct 2026</td><td>Skills sobre MCP (SEP-2640): <code>SkillsClient</code> para listar/leer/verificar skills; hook <code>scopeForRefresh</code> para refresh de tokens</td></tr>
+    <tr><td><a href="https://github.com/modelcontextprotocol/servers/releases" target="_blank">modelcontextprotocol/servers</a></td><td>v2.6.0</td><td>27 nov 2026</td><td>8 vulnerabilidades corregidas en 3 servidores; prevención ejecución programas en config Git LFS; correcciones server-memory, mcp-server-fetch, server-filesystem</td></tr>
+    <tr><td><a href="https://github.com/modelcontextprotocol/inspector/releases" target="_blank">modelcontextprotocol/inspector</a></td><td>Inspector 2.17.0</td><td>27 nov 2026</td><td>Guardia SSRF mejorado contra IPv6/NAT64; extensión de Eventos (SEP-3415) con suscripciones y webhooks; filtrado en Enum pickers</td></tr>
+  </tbody>
+</table>
+
+<h2>Discusiones en Hacker News</h2>
+<blockquote>La API directa de Hacker News (<code>hacker-news.firebaseio.com</code>) no estaba disponible en esta sesión. Datos obtenidos via búsqueda web secundaria; no incluye scores/comentarios en tiempo real.</blockquote>
+<table>
+  <thead>
+    <tr><th>Título</th><th>Contexto</th><th>Link</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Claude Fable 5.2 y Mythos 5.2 (discusión HN)</td><td>Lanzamiento de nuevos modelos Anthropic, nov 2026</td><td><a href="https://news.ycombinator.com/item?id=49779718" target="_blank">HN</a></td></tr>
+    <tr><td>MCP 2026-07-28 Specification Release</td><td>Mayor revisión del protocolo MCP discutida en HN</td><td><a href="https://news.ycombinator.com/item?id=44073785" target="_blank">HN</a></td></tr>
+    <tr><td>Anthropic dona Agent Skills a la Agentic AI Foundation</td><td>Transferencia del estándar bajo Linux Foundation / AAIF</td><td><a href="https://news.ycombinator.com/item?id=49399591" target="_blank">HN</a></td></tr>
+    <tr><td>MCP: The Protocol Quietly Rewiring AI</td><td>Análisis de adopción MCP en Claude, ChatGPT, Gemini e IDEs; +10,000 servidores publicados</td><td><a href="https://aicentral.substack.com/p/mcp-the-protocol-quietly-rewiring" target="_blank">Substack</a></td></tr>
+    <tr><td>Simon Willison — MCP in Claude and ChatGPT</td><td>Análisis de adopción cross-vendor del protocolo MCP (jul 2026)</td><td><a href="https://simonwillison.net/2026/Jul/29/mcp-in-claude-and-chatgpt/" target="_blank">simonwillison.net</a></td></tr>
+  </tbody>
+</table>
+
+<h2>Reddit r/ClaudeAI — Top del Día</h2>
+<blockquote>La API de Reddit (<code>www.reddit.com</code>) no estaba accesible en esta sesión. Datos de fuentes secundarias. No se dispone de scores/comentarios en tiempo real.</blockquote>
+<table>
+  <thead>
+    <tr><th>Tema recurrente</th><th>Descripción</th><th>Fuente</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Límites de uso</td><td>Principal queja en la comunidad; posts reportando que el uso se agota rápidamente en Claude Code</td><td><a href="https://www.reddit.com/r/ClaudeAI/" target="_blank">r/ClaudeAI</a></td></tr>
+    <tr><td>Calidad del modelo</td><td>Debates sobre cambios de comportamiento; posts virales como "Claude Isn't Dumber, It's Just Not Trying" (1519 pts)</td><td><a href="https://www.reddit.com/r/ClaudeAI/" target="_blank">r/ClaudeAI</a></td></tr>
+    <tr><td>Claude Code vs. competidores</td><td>r/ClaudeCode superó a r/Codex con 4,200+ posters activos semanales</td><td><a href="https://www.morphllm.com/claude-code-reddit" target="_blank">morphllm.com</a></td></tr>
+    <tr><td>Lanzamientos de modelos 5.x</td><td>Discusiones sobre Fable 5.2, Mythos 5.2, Haiku 5.5 y Sonnet 5.5</td><td><a href="https://www.reddit.com/r/ClaudeAI/" target="_blank">r/ClaudeAI</a></td></tr>
+    <tr><td>Tamaño comunidad</td><td>+747,000 miembros en r/ClaudeAI (mayo 2026)</td><td><a href="https://thehiveindex.com/communities/r-claudeai/" target="_blank">thehiveindex.com</a></td></tr>
+  </tbody>
+</table>
+
+<h2>Tendencias y Observaciones</h2>
+<ol>
+  <li><strong>Consolidación de la familia de modelos 5.x:</strong> Con el retiro de Sonnet 4.5 y la eliminación de fast mode en Opus 4.8, Anthropic consolida activamente la migración hacia su línea 5.x (Haiku 5.5, Sonnet 5.5, Opus 5.5, Fable 5.2, Mythos 5.2). Esta presión de migración coordinada en un solo día (30 nov) señala un punto de inflexión en el ciclo de vida de modelos.</li>
+  <li><strong>Claude Code como plataforma extensible:</strong> La versión 2.1.333 introduce APIs para plugins/mods que rivalizan con extensiones de IDEs tradicionales (<code>$.session</code>, <code>$.fs</code>, <code>$.http</code>, <code>$.model</code>). Combinado con Code Mode multi-cloud, Claude Code evoluciona hacia una plataforma de desarrollo agentico.</li>
+  <li><strong>MCP madurando hacia seguridad y skills:</strong> Los releases recientes de MCP se enfocan en seguridad (vulnerabilidades SSRF, Git LFS) y la extensión de Skills (SEP-2640). La donación a la Agentic AI Foundation (Linux Foundation) refleja una apuesta por governance abierta y adopción cross-vendor.</li>
+  <li><strong>Breaking changes coordinados en SDKs:</strong> El mismo día (30 nov) se liberaron tres SDKs con cambios breaking. Esta cadencia de releases sincronizados entre SDKs requiere monitoreo cuidadoso por parte de los desarrolladores.</li>
+  <li><strong>Tensión comunidad vs. producto:</strong> Los datos de Reddit señalan fricción persistente en torno a límites de uso y cambios percibidos de calidad de modelos, contrastando con el ritmo acelerado de features nuevas.</li>
+</ol>
+
+<h2>Errores de Fetch</h2>
+<div class="error-section">
+<table>
+  <thead>
+    <tr><th>URL</th><th>Error</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><code>gh api repos/anthropics/*/releases</code></td><td>Error 403 — La sesión de GitHub solo tiene alcance a <code>wrcp20/github-intelligence-reports</code>; se obtuvo data vía WebFetch de páginas públicas de GitHub</td></tr>
+    <tr><td><code>gh api repos/modelcontextprotocol/*/releases</code></td><td>Error 403 — Mismo motivo; se obtuvo data vía WebFetch</td></tr>
+    <tr><td><code>docs.anthropic.com</code> (cualquier ruta)</td><td>ENOTFOUND — dominio no permitido en la red de esta sesión; se usó <code>platform.claude.com</code> como alternativa exitosa</td></tr>
+    <tr><td><code>hacker-news.firebaseio.com</code></td><td>ENOTFOUND — dominio no permitido en la red de esta sesión; se recurrió a WebSearch</td></tr>
+    <tr><td><code>www.reddit.com</code></td><td>Bloqueado por proxy de la sesión; se recurrió a WebSearch para datos de Reddit</td></tr>
+  </tbody>
+</table>
+</div>
+
+<footer>
+  <p><em>Reporte generado automáticamente el 2026-12-01-020703</em></p>
+</footer>
+
+</body>
+</html>
