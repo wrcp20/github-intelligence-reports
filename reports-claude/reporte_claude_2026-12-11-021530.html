@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reporte Ecosistema Claude - 2026-12-11</title>
+<style>
+  body { font-family: Arial, sans-serif; max-width: 1100px; margin: 0 auto; padding: 20px; color: #222; background: #f9f9f9; }
+  h1 { color: #2c3e50; border-bottom: 3px solid #d97706; padding-bottom: 10px; }
+  h2 { color: #1a56db; margin-top: 36px; border-bottom: 1px solid #ddd; padding-bottom: 6px; }
+  h3 { color: #374151; margin-top: 20px; }
+  table { border-collapse: collapse; width: 100%; margin: 16px 0; background: #fff; }
+  thead { background: #1e3a5f; color: #fff; }
+  th { padding: 10px 12px; text-align: left; font-size: 0.9em; }
+  td { padding: 9px 12px; border-bottom: 1px solid #e2e8f0; font-size: 0.88em; vertical-align: top; }
+  tr:nth-child(even) { background: #f1f5f9; }
+  a { color: #1a56db; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .highlight { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 12px 16px; margin: 8px 0; border-radius: 4px; }
+  .highlight li { margin: 6px 0; }
+  .error-box { background: #fff5f5; border-left: 4px solid #e53e3e; padding: 10px 16px; margin: 8px 0; border-radius: 4px; font-size: 0.88em; }
+  .observation { background: #f0f9ff; border-left: 4px solid #0ea5e9; padding: 10px 16px; margin: 8px 0; border-radius: 4px; }
+  footer { margin-top: 40px; border-top: 1px solid #ddd; padding-top: 12px; color: #888; font-size: 0.82em; text-align: center; }
+  .na { color: #9ca3af; font-style: italic; }
+  .badge-new { background: #22c55e; color: #fff; padding: 1px 7px; border-radius: 10px; font-size: 0.75em; margin-left: 5px; }
+  .badge-sec { background: #ef4444; color: #fff; padding: 1px 7px; border-radius: 10px; font-size: 0.75em; margin-left: 5px; }
+</style>
+</head>
+<body>
+
+<h1>&#127916; Reporte Ecosistema Claude</h1>
+<p><strong>Fecha:</strong> 2026-12-11 | <strong>Generado:</strong> 02:15:30 UTC</p>
+
+<h2>&#11088; Highlights del D&#237;a</h2>
+<div class="highlight">
+<ul>
+  <li><strong>Claude Code v2.1.345</strong> publicado el 10 de diciembre: soporte para reanudar workflows fallidos desde <code>/workflows</code>, selecci&#243;n de texto con Shift-clic en pantalla completa, e inicio de sesi&#243;n con Workforce Identity (Vertex AI) y Microsoft Entra ID (Foundry).</li>
+  <li><strong>Herramientas as&#237;ncronas (Async Tools)</strong> lanzadas en la API de mensajes y en Claude Managed Agents el 9 de diciembre: las aplicaciones pueden responder inmediatamente con <code>status: "running"</code> y enviar el resultado real m&#225;s tarde.</li>
+  <li><strong>MCP TypeScript SDK v2.5.0</strong> (8 de diciembre) agrega spans y m&#233;tricas OpenTelemetry opt-in y extensiones experimentales de servidor/cliente.</li>
+  <li><strong>Anthropic actualiza su evaluaci&#243;n de riesgos de alineamiento y I+D de IA</strong> (10 de diciembre), en el contexto de su IPO reciente (cerrado el 20 de noviembre).</li>
+  <li><strong>SDK Python v2.20.0 y TypeScript sdk-v1.20.0</strong> publicados simult&#225;neamente el 10 de diciembre, a&#241;adiendo filtrado y agrupaci&#243;n de proyectos en reportes de uso y costo.</li>
+</ul>
+</div>
+
+<h2>&#128222; Anuncios Oficiales Anthropic</h2>
+<table>
+  <thead><tr><th>T&#237;tulo</th><th>Fecha</th><th>Categor&#237;a</th><th>Link</th></tr></thead>
+  <tbody>
+    <tr><td>Actualizando evaluaciones de riesgo de alineamiento e I+D de IA del Informe de Riesgos de Agosto</td><td>10 Dic 2026</td><td>Anuncios</td><td><a href="https://www.anthropic.com/news/risk-report-updates" target="_blank">ver</a></td></tr>
+    <tr><td>Declaraci&#243;n conjunta de Anthropic y OpenAI sobre avances recientes en criptograf&#237;a</td><td>05 Dic 2026</td><td>Anuncios</td><td><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank">ver</a></td></tr>
+    <tr><td>Midiendo las capacidades del modelo para marcar el ritmo en la frontera</td><td>04 Dic 2026</td><td>Investigaci&#243;n</td><td><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" target="_blank">ver</a></td></tr>
+    <tr><td>Declaraci&#243;n conjunta sobre transici&#243;n a criptograf&#237;a post-cu&#225;ntica</td><td>02 Dic 2026</td><td>Seguridad</td><td><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" target="_blank">ver</a></td></tr>
+    <tr><td>Anthropic anuncia cierre de IPO incluyendo ejercicio completo de opci&#243;n de suscripci&#243;n</td><td>20 Nov 2026</td><td>Anuncios</td><td><a href="https://www.anthropic.com/news/ipo-close" target="_blank">ver</a></td></tr>
+    <tr><td>Anthropic fija precio de su oferta p&#250;blica inicial</td><td>18 Nov 2026</td><td>Anuncios</td><td><a href="https://www.anthropic.com/news/anthropic-prices-initial-public-offering" target="_blank">ver</a></td></tr>
+    <tr><td>Anthropic lanza roadshow para su IPO propuesta</td><td>10 Nov 2026</td><td>Anuncios</td><td><a href="https://www.anthropic.com/news/roadshow-launch" target="_blank">ver</a></td></tr>
+    <tr><td>Presentando Claude Fable 5.2 y Claude Mythos 5.2 <span class="badge-new">NEW</span></td><td>09 Nov 2026</td><td>Anuncios</td><td><a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" target="_blank">ver</a></td></tr>
+    <tr><td>AI for Science se expande a fundaciones e instituciones de investigaci&#243;n</td><td>28 Oct 2026</td><td>Anuncios</td><td><a href="https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions" target="_blank">ver</a></td></tr>
+    <tr><td>Ampliando nuestra asociaci&#243;n con GSA para llevar Claude a todos los niveles de gobierno</td><td>27 Oct 2026</td><td>Alianzas</td><td><a href="https://www.anthropic.com/news/expanding-partnership-gsa" target="_blank">ver</a></td></tr>
+  </tbody>
+</table>
+
+<h2>&#128214; Release Notes Oficiales (platform.claude.com/docs)</h2>
+
+<h3>API</h3>
+<table>
+  <thead><tr><th>Fecha</th><th>Cambio</th><th>Link</th></tr></thead>
+  <tbody>
+    <tr><td>10 Dic 2026</td><td>La Admin API permite gestionar etiquetas de proyecto (project tags) para clasificar uso y costos en Claude Enterprise (beta).</td><td><a href="https://platform.claude.com/docs/en/manage-claude/project-tags" target="_blank">ver</a></td></tr>
+    <tr><td>10 Dic 2026</td><td>La API emite spans <code>anthropic.messages.create</code> para solicitudes en un Message Batch. Desactivar con header <code>traceparent</code> con sampled flag en off.</td><td><a href="https://platform.claude.com/docs/en/api/opentelemetry/spans#anthropic-messages-create-in-a-message-batch" target="_blank">ver</a></td></tr>
+    <tr><td>09 Dic 2026</td><td>Herramientas personalizadas en Claude Managed Agents soportan pol&#237;ticas de permisos: <code>auto</code> o <code>always_ask</code>.</td><td><a href="https://platform.claude.com/docs/en/managed-agents/permission-policies#custom-tools" target="_blank">ver</a></td></tr>
+    <tr><td>09 Dic 2026</td><td>Lectura y reemplazo de la lista de IPs permitidas de la organizaci&#243;n mediante la Admin API (beta).</td><td><a href="https://platform.claude.com/docs/en/manage-claude/ip-allowlist-api" target="_blank">ver</a></td></tr>
+    <tr><td>09 Dic 2026</td><td><strong>Async tools</strong> lanzadas en la Messages API <span class="badge-new">NEW</span>. Responder con <code>status: "running"</code> y enviar resultado real m&#225;s tarde. Verificar soporte con <code>capabilities.async_tools.supported</code>.</td><td><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools" target="_blank">ver</a></td></tr>
+    <tr><td>09 Dic 2026</td><td>Compliance Access Key con scope <code>read:compliance_org_data</code> puede leer conectores y solicitudes via Admin API (beta Enterprise).</td><td><a href="https://platform.claude.com/docs/en/manage-claude/compliance-org-data#read-connectors-and-connector-requests" target="_blank">ver</a></td></tr>
+    <tr><td>09 Dic 2026</td><td>Compliance API Activity Feed muestra etiquetas de sensibilidad Microsoft Purview (MIP labels) para archivos subidos (beta Enterprise).</td><td><a href="https://platform.claude.com/docs/en/manage-claude/compliance-content-data#sensitivity-labels" target="_blank">ver</a></td></tr>
+    <tr><td>09 Dic 2026</td><td>Async tools en beta para Claude Managed Agents: configurar <code>async_tools: {"type": "enabled"}</code> al crear sesi&#243;n.</td><td><a href="https://platform.claude.com/docs/en/managed-agents/async-tools" target="_blank">ver</a></td></tr>
+  </tbody>
+</table>
+
+<h3>Claude Code</h3>
+<table>
+  <thead><tr><th>Versi&#243;n</th><th>Fecha</th><th>Cambio</th><th>Link</th></tr></thead>
+  <tbody>
+    <tr><td>v2.1.345</td><td>10 Dic 2026</td><td>Reanudaci&#243;n de workflows, Shift-clic texto, inicio sesi&#243;n Workforce Identity/Entra ID, cambio autom&#225;tico de modelo para criptoan&#225;lisis, renombra <code>/release-notes</code> a <code>/changelog</code>.</td><td><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.345" target="_blank">ver</a></td></tr>
+    <tr><td>v2.1.341</td><td>09 Dic 2026</td><td>Nuevo setting <code>customHeadersHelper</code> para gateways. Sandbox ya no lee logins SSH/cloud guardados. Breaking: Windows Bash rechaza backslashes duplicados por hooks.</td><td><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.341" target="_blank">ver</a></td></tr>
+    <tr><td>v2.1.340</td><td>08 Dic 2026</td><td><code>lockedEffortLevel</code> en managed settings. Inicio Google en <code>/login</code> para Vertex AI. <code>managed.require_loaded_settings</code> en gateway. Accept-edits pide confirmaci&#243;n en <code>mv</code>.</td><td><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.340" target="_blank">ver</a></td></tr>
+    <tr><td>v2.1.339</td><td>07 Dic 2026</td><td>Haiku 5.5 en Bedrock/Vertex/Foundry. Code Mode con Remote Control, <code>/background</code> y <code>/fork</code>. Plugins en scope de usuario se cargan sin <code>/reload-plugins</code>.</td><td><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.339" target="_blank">ver</a></td></tr>
+    <tr><td>v2.1.337</td><td>04 Dic 2026</td><td><code>/plugin install &lt;git address&gt;</code>. "Run in background" para skills. Auto mode pregunta en vez de rechazar cuando el safety check no puede ejecutar.</td><td><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.337" target="_blank">ver</a></td></tr>
+  </tbody>
+</table>
+
+<h2>&#128230; Releases &#8212; Claude Code y SDKs Oficiales (GitHub)</h2>
+<table>
+  <thead><tr><th>Repo</th><th>Versi&#243;n</th><th>Fecha</th><th>Resumen</th></tr></thead>
+  <tbody>
+    <tr><td><a href="https://github.com/anthropics/claude-code/releases" target="_blank">anthropics/claude-code</a></td><td>v2.1.345</td><td>10 Dic 2026</td><td>Reanudaci&#243;n de workflows, Shift-clic texto, inicio sesi&#243;n Workforce Identity/Entra ID, cambio autom&#225;tico de modelo para criptoan&#225;lisis.</td></tr>
+    <tr><td><a href="https://github.com/anthropics/anthropic-sdk-python/releases" target="_blank">anthropics/anthropic-sdk-python</a></td><td>v2.20.0</td><td>10 Dic 2026</td><td>Filtrado y agrupaci&#243;n de proyectos en reportes de uso/costo, Project tags en Admin API, <code>delivery_health.traces</code> en telemetr&#237;a beta.</td></tr>
+    <tr><td><a href="https://github.com/anthropics/anthropic-sdk-typescript/releases" target="_blank">anthropics/anthropic-sdk-typescript</a></td><td>sdk-v1.20.0</td><td>10 Dic 2026</td><td>Filtrado y agrupaci&#243;n de proyectos en reportes de uso/costo, Project tags en Admin API, timeout aplica durante lectura del body de respuesta.</td></tr>
+    <tr><td><a href="https://github.com/anthropics/claude-agent-sdk-python/releases" target="_blank">anthropics/claude-agent-sdk-python</a></td><td>v0.2.191</td><td>10 Dic 2026</td><td>Release publicado en PyPI (<code>claude-agent-sdk==0.2.191</code>). Sin notas de release detalladas en el repositorio.</td></tr>
+    <tr><td><a href="https://github.com/anthropics/claude-agent-sdk-typescript/releases" target="_blank">anthropics/claude-agent-sdk-typescript</a></td><td>v0.3.345</td><td>10 Dic 2026</td><td>Agrega <code>settingsDelivery: 'initialize'</code>, exportaci&#243;n alpha de testing. Fix: <code>setModel()</code> ignorado al inicio de un turno. Depreca <code>assistant</code> y <code>compact_boundary</code> en <code>query()</code>.</td></tr>
+    <tr><td><a href="https://github.com/anthropics/anthropic-cookbook" target="_blank">anthropics/anthropic-cookbook</a></td><td class="na">Sin releases</td><td class="na">&#8212;</td><td class="na">Sin releases formales publicados en el repositorio.</td></tr>
+  </tbody>
+</table>
+
+<h2>&#128279; Releases &#8212; Model Context Protocol</h2>
+<table>
+  <thead><tr><th>Repo</th><th>Versi&#243;n</th><th>Fecha</th><th>Resumen</th></tr></thead>
+  <tbody>
+    <tr><td><a href="https://github.com/modelcontextprotocol/typescript-sdk/releases" target="_blank">modelcontextprotocol/typescript-sdk</a></td><td>v2.5.0</td><td>08 Dic 2026</td><td>Spans y m&#233;tricas OpenTelemetry opt-in, opci&#243;n <code>logger</code>, extensiones experimentales servidor/cliente, checks de tipo compile-time para tool results.</td></tr>
+    <tr><td><a href="https://github.com/modelcontextprotocol/servers/releases" target="_blank">modelcontextprotocol/servers</a></td><td>v2.7.0</td><td>05 Dic 2026</td><td>32 correcciones de seguridad (5 cr&#237;ticas, 11 altas, 9 medias, 7 bajas) principalmente en <code>mcp-server-git</code>. <span class="badge-sec">SEC</span></td></tr>
+    <tr><td><a href="https://github.com/modelcontextprotocol/inspector/releases" target="_blank">modelcontextprotocol/inspector</a></td><td>2.18.0</td><td>05 Dic 2026</td><td>Escapa caracteres de control terminal (GHSA-2mr9-588x-f57x). Ruta OAuth callback personalizada, visualizaci&#243;n de webhooks. <span class="badge-sec">SEC</span></td></tr>
+    <tr><td><a href="https://github.com/modelcontextprotocol/inspector/releases" target="_blank">modelcontextprotocol/inspector</a></td><td>1.0.8</td><td>04 Dic 2026</td><td>Release de seguridad para la l&#237;nea v1 (deprecated). Sandbox proxy solo env&#237;a mensajes al mismo origen (GHSA-v2hc-926m-x3hr). <span class="badge-sec">SEC</span></td></tr>
+    <tr><td><a href="https://github.com/modelcontextprotocol/specification/releases" target="_blank">modelcontextprotocol/specification</a></td><td>2026-07-28</td><td>28 Jul 2026</td><td class="na">&#218;ltima revisi&#243;n estable. Sin releases nuevos en los &#250;ltimos 30 d&#237;as.</td></tr>
+    <tr><td><a href="https://github.com/modelcontextprotocol/python-sdk/releases" target="_blank">modelcontextprotocol/python-sdk</a></td><td>v2.3.0</td><td>02 Oct 2026</td><td class="na">Versi&#243;n m&#225;s reciente. Sin releases nuevos en los &#250;ltimos 30 d&#237;as.</td></tr>
+  </tbody>
+</table>
+
+<h2>&#128293; Discusiones en Hacker News</h2>
+<div class="error-box">
+  No fue posible acceder a Hacker News en esta ejecuci&#243;n. Los hosts <code>hacker-news.firebaseio.com</code> y <code>news.ycombinator.com</code> est&#225;n bloqueados por la configuraci&#243;n de red del entorno. Ver secci&#243;n de Errores de Fetch.
+</div>
+
+<h2>&#128172; Reddit r/ClaudeAI &#8212; Top del D&#237;a</h2>
+<div class="error-box">
+  No fue posible acceder a Reddit en esta ejecuci&#243;n. El host <code>www.reddit.com</code> est&#225; bloqueado por la configuraci&#243;n de red del entorno. Ver secci&#243;n de Errores de Fetch.
+</div>
+
+<h2>&#128200; Tendencias y Observaciones</h2>
+
+<div class="observation">
+  <strong>1. Cadencia de releases muy activa esta semana:</strong> Claude Code lanz&#243; 5 versiones en 7 d&#237;as (2.1.337 &#8594; 2.1.345), el SDK Python 5 versiones en 10 d&#237;as, y los Agent SDKs siguen el mismo ritmo. Esto indica un ciclo de desarrollo extremadamente acelerado.
+</div>
+<div class="observation">
+  <strong>2. Async Tools es el lanzamiento de API m&#225;s significativo de la semana:</strong> Responder con <code>status: "running"</code> y entregar resultados diferidos transforma c&#243;mo los agentes manejan herramientas de larga duraci&#243;n. Es un cambio arquitect&#243;nico importante para aplicaciones ag&#233;nticas.
+</div>
+<div class="observation">
+  <strong>3. Seguridad como prioridad en el ecosistema MCP:</strong> Los servidores MCP recibieron 32 correcciones de seguridad en v2.7.0 (5 cr&#237;ticas), y el Inspector MCP tuvo dos releases de seguridad en dos d&#237;as consecutivos. La superficie de ataque de las integraciones MCP crece con su adopci&#243;n.
+</div>
+<div class="observation">
+  <strong>4. IPO y posicionamiento estrat&#233;gico:</strong> El cierre del IPO (20 nov) y los anuncios de criptograf&#237;a post-cu&#225;ntica (con OpenAI) y la actualizaci&#243;n del informe de riesgos (10 dic) refuerzan la narrativa de "AI de seguridad ante todo" justo tras hacerse p&#250;blica. Claude Fable 5.2 y Mythos 5.2 (nov 9) consolidan su posici&#243;n en el segmento premium.
+</div>
+<div class="observation">
+  <strong>5. El ecosistema de agentes gana profundidad:</strong> Las versiones del Agent SDK TypeScript agregan <code>settingsDelivery: 'initialize'</code>, <code>askWhenAutoModeCannotCheck</code>, y mejor gesti&#243;n de sesiones abortadas. El SDK converge hacia un framework de producci&#243;n estable para agentes aut&#243;nomos.
+</div>
+
+<h2>&#9888; Errores de Fetch</h2>
+<ul>
+  <li><strong>hacker-news.firebaseio.com</strong> &#8212; Bloqueado por pol&#237;tica de red del entorno (HTTP 403 / connect_rejected). No se pudieron obtener historias de HackerNews.</li>
+  <li><strong>news.ycombinator.com</strong> &#8212; Bloqueado por pol&#237;tica de red del entorno (ENOTFOUND). No se pudieron obtener items individuales de HN.</li>
+  <li><strong>www.reddit.com</strong> &#8212; Bloqueado por pol&#237;tica de red del entorno (HTTP 403 / connect_rejected). No se pudieron obtener posts de r/ClaudeAI.</li>
+  <li><strong>docs.anthropic.com</strong> &#8212; Bloqueado por pol&#237;tica de red del entorno (ENOTFOUND). Se utiliz&#243; <code>platform.claude.com/docs</code> como fallback exitosamente.</li>
+  <li><strong>api.github.com</strong> (v&#237;a <code>gh</code> CLI) &#8212; Acceso denegado para repos externos al repositorio de la sesi&#243;n. Se utilizaron p&#225;ginas HTML de GitHub como fallback exitosamente.</li>
+  <li><strong>api.github.com</strong> (v&#237;a WebFetch) &#8212; HTTP 403. Requiere autenticaci&#243;n que el proxy no provee.</li>
+  <li><strong>anthropics/anthropic-cookbook</strong> &#8212; Sin releases formales publicados en el repositorio.</li>
+</ul>
+
+<footer>
+  <p><em>Reporte generado autom&#225;ticamente el 2026-12-11-021530</em></p>
+</footer>
+
+</body>
+</html>
